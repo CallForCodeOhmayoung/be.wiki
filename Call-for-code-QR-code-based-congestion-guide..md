@@ -9,3 +9,5 @@ QR 코드 발급은 핸드폰 인증을 통해 이루어지며 모든 입출입�
 - 건물의 출입을 관리한다. (태깅)
 - QR 코드를 발급한다.
 - 이용자 입출입 이력을 알려준다.
+
+![](https://github.com/CallForCodeOhmayoung/be/blob/master/diagram.png?raw=true)
